@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: >
+  Si vous utilisez ce script dans le cadre d'une publication,
+  merci de le citer en utilisant ces métadonnées.
+title: gallica_download
+abstract: >
+  Script Python pour le téléchargement en masse des pages JPEG
+  d'un périodique numérisé sur Gallica (BnF) via les APIs IIIF
+  et Issues. Développé dans le cadre d'un projet HTR sur des
+  sources coloniales du XVIIIe siècle (Affiches américaines,
+  Saint-Domingue, 1766-1789).
+type: software
+license: MIT
+repository-code: https://github.com/<votre-nom>/gallica_download
+keywords:
+  - Gallica
+  - BnF
+  - IIIF
+  - HTR
+  - OCR
+  - périodique
+  - histoire coloniale
+  - Saint-Domingue
+  - humanités numériques
+authors:
+  - name: "<votre nom>"
+    # affiliation: "<votre institution>"
+    # orcid: "https://orcid.org/xxxx-xxxx-xxxx-xxxx"
+notes: >
+  Ce script a été développé avec l'assistance de Claude (Anthropic),
+  modèle Claude Sonnet 4.6, dans le cadre d'un dialogue itératif
+  de débogage et de mise au point. Le code a été testé et validé
+  par l'auteure du projet.

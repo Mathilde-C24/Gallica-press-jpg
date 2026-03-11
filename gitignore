@@ -1,0 +1,32 @@
+# Dossier de sortie par défaut — les images téléchargées ne sont pas versionnées
+gallica_output/
+
+# Journal d'erreurs généré à l'exécution
+errors.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
